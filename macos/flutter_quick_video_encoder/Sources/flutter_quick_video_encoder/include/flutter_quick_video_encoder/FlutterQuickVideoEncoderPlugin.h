@@ -1,0 +1,1 @@
+../../../../../../ios/flutter_quick_video_encoder/Sources/flutter_quick_video_encoder/include/flutter_quick_video_encoder/FlutterQuickVideoEncoderPlugin.h

@@ -1,4 +1,4 @@
-#import "FlutterQuickVideoEncoderPlugin.h"
+#import "./include/flutter_quick_video_encoder/FlutterQuickVideoEncoderPlugin.h"
 #import <Foundation/Foundation.h>
 
 #import <AVFoundation/AVFoundation.h>

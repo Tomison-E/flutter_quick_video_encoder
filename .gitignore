@@ -6,3 +6,7 @@ example/*
 !example/lib/
 !example/lib/main.dart
 !example/pubspec.yaml
+
+# Swift Package Manager
+.build/
+.swiftpm/

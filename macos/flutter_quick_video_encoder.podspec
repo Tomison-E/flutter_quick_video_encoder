@@ -11,8 +11,8 @@ Pod::Spec.new do |s|
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Chip Weinberger' => 'weinbergerc@gmail.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
-  s.public_header_files = 'Classes/**/*.h'
+  s.source_files = 'flutter_quick_video_encoder/Sources/flutter_quick_video_encoder/**/*.{h,m}'
+  s.public_header_files = 'flutter_quick_video_encoder/Sources/flutter_quick_video_encoder/include/**/*.h'
   s.dependency 'FlutterMacOS'
   s.platform = :osx, '10.11'
   s.framework = 'AVFoundation', 'CoreMedia'
